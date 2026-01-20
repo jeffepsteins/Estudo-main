@@ -1,0 +1,16 @@
+/ORANGEBALL/
+├── public/
+│   └── index.html               # Arquivo base
+├── src/
+│   ├── assets/                  # Imagens, fontes, etc
+│   ├── components/              # Componentes reutilizáveis
+│   │   ├── Header.jsx           # Cabeçalho com navegação
+│   │   └── PlayerCard.jsx       # Cartão de jogador (para lista)
+│   ├── pages/                   # Páginas principais
+│   │   ├── Home.jsx             # Página inicial
+│   │   ├── Players.jsx          # Página de jogadores
+│   │   └── Teams.jsx            # Página de times
+│   ├── App.jsx                  # Roteamento e estrutura principal
+│   └── main.jsx                 # Ponto de entrada do React
+ oq cada parte fazOKKKK
+ 
